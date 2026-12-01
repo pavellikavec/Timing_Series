@@ -1,1 +1,1 @@
-It is about Czech National Debt prediction and sad future devaluating savings.
+It is about Czech National Debt prediction and sad future devaluation of savings.
